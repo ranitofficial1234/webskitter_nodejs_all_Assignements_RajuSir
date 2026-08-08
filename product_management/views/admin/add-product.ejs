@@ -1,0 +1,88 @@
+<%- include('../partials/header') %>
+
+<div class="container mt-5">
+
+  <div class="row justify-content-center">
+
+    <div class="col-md-7">
+
+      <div class="card p-4">
+
+        <h2 class="mb-4">Add Product</h2>
+
+        <form
+          action="/admin/products"
+          method="POST"
+          enctype="multipart/form-data"
+        >
+
+          <input
+            type="text"
+            name="name"
+            class="form-control mb-3"
+            placeholder="Product Name"
+          >
+
+          <textarea
+            name="description"
+            class="form-control mb-3"
+            placeholder="Description"
+          ></textarea>
+
+          <input
+            type="text"
+            name="category"
+            class="form-control mb-3"
+            placeholder="Category"
+          >
+
+          <input
+            type="text"
+            name="size"
+            class="form-control mb-3"
+            placeholder="Sizes Example: S,M,L"
+          >
+
+          <input
+            type="number"
+            name="price"
+            class="form-control mb-3"
+            placeholder="Price"
+          >
+
+          <input
+            type="number"
+            name="stock"
+            class="form-control mb-3"
+            placeholder="Stock"
+          >
+
+          <select
+            name="status"
+            class="form-control mb-3"
+          >
+            <option value="active">Active</option>
+            <option value="inactive">Inactive</option>
+          </select>
+
+          <input
+            type="file"
+            name="image"
+            class="form-control mb-3"
+          >
+
+          <button class="btn btn-dark w-100">
+            Add Product
+          </button>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<%- include('../partials/footer') %>

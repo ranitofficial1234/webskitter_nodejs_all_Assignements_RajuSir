@@ -1,0 +1,20 @@
+<%- include('../partials/header') %>
+
+<h3 class="mb-3"><%= categoryData ? 'Edit Category' : 'Add Category' %></h3>
+
+<div class="card p-4" style="max-width: 500px;">
+  <% if (error) { %>
+    <div class="alert alert-danger"><%= error %></div>
+  <% } %>
+
+  <form method="POST" action="<%= categoryData ? '/categories/edit/' + categoryData._id : '/categories/add' %>">
+    <div class="mb-3">
+      <label class="form-label">Category Name</label>
+      <input type="text" name="name" class="form-control" value="<%= categoryData ? categoryData.name : '' %>" required>
+    </div>
+    <button type="submit" class="btn btn-primary">Save</button>
+    <a href="/categories" class="btn btn-secondary">Cancel</a>
+  </form>
+</div>
+
+<%- include('../partials/footer') %>

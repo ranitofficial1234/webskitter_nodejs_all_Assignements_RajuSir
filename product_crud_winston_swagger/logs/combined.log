@@ -1,0 +1,116 @@
+2026-07-07T09:13:45.457Z [INFO]: MongoDB connected successfully
+2026-07-07T09:13:45.490Z [INFO]: App listening on port 5000
+2026-07-07T09:13:56.863Z [INFO]: MongoDB connected successfully
+2026-07-07T09:13:56.879Z [INFO]: App listening on port 5000
+2026-07-07T09:18:36.859Z [INFO]: MongoDB connected successfully
+2026-07-07T09:18:36.869Z [INFO]: App listening on port 5000
+2026-07-07T09:18:42.501Z [INFO]: MongoDB connected successfully
+2026-07-07T09:18:42.523Z [INFO]: App listening on port 5000
+2026-07-07T09:20:52.090Z [ERROR]: TypeError: next is not a function
+    at model.hashPassword (C:\Users\Ranit\OneDrive\Desktop\all_projects\product_crud_winston_swagger\app\models\userSchema.js:37:3)
+    at async Kareem.execPre (C:\Users\Ranit\OneDrive\Desktop\all_projects\product_crud_winston_swagger\node_modules\kareem\index.js:61:24)
+    at async model.$__save (C:\Users\Ranit\OneDrive\Desktop\all_projects\product_crud_winston_swagger\node_modules\mongoose\lib\model.js:403:5)
+    at async maybeTracedSave (C:\Users\Ranit\OneDrive\Desktop\all_projects\product_crud_winston_swagger\node_modules\mongoose\lib\model.js:675:7)
+    at async Function.create (C:\Users\Ranit\OneDrive\Desktop\all_projects\product_crud_winston_swagger\node_modules\mongoose\lib\model.js:2763:5)
+    at async register (C:\Users\Ranit\OneDrive\Desktop\all_projects\product_crud_winston_swagger\app\controllers\authController.js:26:20)
+2026-07-07T09:20:52.209Z [INFO]: HTTP POST /api/auth/register -> 500 (250ms)
+2026-07-07T09:21:29.559Z [INFO]: MongoDB connected successfully
+2026-07-07T09:21:29.579Z [INFO]: App listening on port 5000
+2026-07-07T09:22:16.060Z [INFO]: MongoDB connected successfully
+2026-07-07T09:22:16.072Z [INFO]: App listening on port 5000
+2026-07-07T09:22:18.480Z [ERROR]: TypeError: next is not a function
+    at model.hashPassword (C:\Users\Ranit\OneDrive\Desktop\all_projects\product_crud_winston_swagger\app\models\userSchema.js:37:3)
+    at async Kareem.execPre (C:\Users\Ranit\OneDrive\Desktop\all_projects\product_crud_winston_swagger\node_modules\kareem\index.js:61:24)
+    at async model.$__save (C:\Users\Ranit\OneDrive\Desktop\all_projects\product_crud_winston_swagger\node_modules\mongoose\lib\model.js:403:5)
+    at async maybeTracedSave (C:\Users\Ranit\OneDrive\Desktop\all_projects\product_crud_winston_swagger\node_modules\mongoose\lib\model.js:675:7)
+    at async Function.create (C:\Users\Ranit\OneDrive\Desktop\all_projects\product_crud_winston_swagger\node_modules\mongoose\lib\model.js:2763:5)
+    at async register (C:\Users\Ranit\OneDrive\Desktop\all_projects\product_crud_winston_swagger\app\controllers\authController.js:26:20)
+2026-07-07T09:22:18.493Z [INFO]: HTTP POST /api/auth/register -> 500 (201ms)
+2026-07-07T09:24:45.979Z [INFO]: MongoDB connected successfully
+2026-07-07T09:24:45.998Z [INFO]: App listening on port 5000
+2026-07-07T09:24:49.539Z [INFO]: New user registered: jane@example.com
+2026-07-07T09:24:49.546Z [INFO]: HTTP POST /api/auth/register -> 201 (595ms)
+2026-07-07T09:25:13.873Z [INFO]: MongoDB connected successfully
+2026-07-07T09:25:13.894Z [INFO]: App listening on port 5000
+2026-07-07T09:26:02.846Z [INFO]: User logged in: jane@example.com
+2026-07-07T09:26:02.854Z [INFO]: HTTP POST /api/auth/login -> 200 (201ms)
+2026-07-07T14:55:23.693Z [INFO]: HTTP GET /api/products -> 200 (1093ms)
+2026-07-07T14:56:09.247Z [ERROR]: Error: Route not found - /api/auth/login
+    at notFound (C:\Users\Ranit\OneDrive\Desktop\all_projects\product_crud_winston_swagger\app\middlewares\errorMiddleware.js:6:8)
+    at Layer.handleRequest (C:\Users\Ranit\OneDrive\Desktop\all_projects\product_crud_winston_swagger\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\Ranit\OneDrive\Desktop\all_projects\product_crud_winston_swagger\node_modules\router\index.js:342:13)
+    at C:\Users\Ranit\OneDrive\Desktop\all_projects\product_crud_winston_swagger\node_modules\router\index.js:297:9
+    at processParams (C:\Users\Ranit\OneDrive\Desktop\all_projects\product_crud_winston_swagger\node_modules\router\index.js:582:12)
+    at next (C:\Users\Ranit\OneDrive\Desktop\all_projects\product_crud_winston_swagger\node_modules\router\index.js:291:5)
+    at C:\Users\Ranit\OneDrive\Desktop\all_projects\product_crud_winston_swagger\node_modules\router\index.js:688:15
+    at next (C:\Users\Ranit\OneDrive\Desktop\all_projects\product_crud_winston_swagger\node_modules\router\index.js:276:14)
+    at Function.handle (C:\Users\Ranit\OneDrive\Desktop\all_projects\product_crud_winston_swagger\node_modules\router\index.js:186:3)
+    at router (C:\Users\Ranit\OneDrive\Desktop\all_projects\product_crud_winston_swagger\node_modules\router\index.js:60:12)
+2026-07-07T14:56:09.252Z [INFO]: HTTP GET /api/auth/login -> 404 (5ms)
+2026-07-07T14:56:25.402Z [INFO]: User logged in: jane@example.com
+2026-07-07T14:56:25.404Z [INFO]: HTTP POST /api/auth/login -> 200 (207ms)
+2026-07-07T15:00:07.747Z [ERROR]: TypeError: Cannot read properties of undefined (reading 'uploadImageToCloudinary')
+    at create (C:\Users\Ranit\OneDrive\Desktop\all_projects\product_crud_winston_swagger\app\controllers\productController.js:59:35)
+    at Layer.handleRequest (C:\Users\Ranit\OneDrive\Desktop\all_projects\product_crud_winston_swagger\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Ranit\OneDrive\Desktop\all_projects\product_crud_winston_swagger\node_modules\router\lib\route.js:157:13)
+    at done (C:\Users\Ranit\OneDrive\Desktop\all_projects\product_crud_winston_swagger\node_modules\multer\lib\make-middleware.js:70:7)
+    at indicateDone (C:\Users\Ranit\OneDrive\Desktop\all_projects\product_crud_winston_swagger\node_modules\multer\lib\make-middleware.js:74:68)
+    at Multipart.<anonymous> (C:\Users\Ranit\OneDrive\Desktop\all_projects\product_crud_winston_swagger\node_modules\multer\lib\make-middleware.js:258:7)
+    at Multipart.emit (node:events:518:28)
+    at emitCloseNT (node:internal/streams/destroy:148:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-07-07T15:00:07.754Z [INFO]: HTTP POST /api/products -> 500 (165ms)
+2026-07-07T15:03:29.867Z [INFO]: MongoDB connected successfully
+2026-07-07T15:03:29.877Z [INFO]: App listening on port 5000
+2026-07-07T15:07:48.169Z [INFO]: MongoDB connected successfully
+2026-07-07T15:07:48.193Z [INFO]: App listening on port 5000
+2026-07-07T15:08:02.760Z [INFO]: Image uploaded to Cloudinary: product-crud/thgtaq7i2i2mzp4drh9i
+2026-07-07T15:08:03.108Z [INFO]: HTTP POST /api/products -> 201 (7034ms)
+2026-07-07T15:08:06.090Z [INFO]: Image uploaded to Cloudinary: product-crud/znlg4rgjxmsdgidtvlkp
+2026-07-07T15:08:06.177Z [INFO]: HTTP POST /api/products -> 201 (6785ms)
+2026-07-07T15:08:51.137Z [INFO]: MongoDB connected successfully
+2026-07-07T15:08:51.151Z [INFO]: App listening on port 5000
+2026-07-07T15:10:00.253Z [INFO]: HTTP GET /api/products/6a4d16565a8185390a1bde6a -> 200 (98ms)
+2026-07-07T15:10:31.520Z [INFO]: Image uploaded to Cloudinary: product-crud/l2jl5rizpnqs1lihcwcb
+2026-07-07T15:10:32.259Z [INFO]: Cloudinary image unlinked: product-crud/znlg4rgjxmsdgidtvlkp
+2026-07-07T15:10:32.408Z [INFO]: HTTP PUT /api/products/6a4d16565a8185390a1bde6a -> 200 (5840ms)
+2026-07-07T15:10:50.516Z [INFO]: Cloudinary image unlinked: product-crud/l2jl5rizpnqs1lihcwcb
+2026-07-07T15:10:50.597Z [INFO]: HTTP DELETE /api/products/6a4d16565a8185390a1bde6a -> 200 (3160ms)
+2026-07-07T15:21:41.064Z [INFO]: MongoDB connected successfully
+2026-07-07T15:21:41.083Z [INFO]: App listening on port 5000
+2026-07-07T15:22:15.981Z [INFO]: MongoDB connected successfully
+2026-07-07T15:22:15.991Z [INFO]: App listening on port 5000
+2026-07-07T15:23:12.170Z [INFO]: MongoDB connected successfully
+2026-07-07T15:23:12.188Z [INFO]: App listening on port 5000
+2026-07-07T15:27:17.431Z [INFO]: MongoDB connected successfully
+2026-07-07T15:27:17.442Z [INFO]: App listening on port 5000
+2026-07-07T15:27:32.826Z [INFO]: MongoDB connected successfully
+2026-07-07T15:27:32.845Z [INFO]: App listening on port 5000
+2026-07-07T15:27:54.117Z [INFO]: MongoDB connected successfully
+2026-07-07T15:27:54.136Z [INFO]: App listening on port 5000
+2026-07-07T15:32:21.869Z [INFO]: MongoDB connected successfully
+2026-07-07T15:32:21.888Z [INFO]: App listening on port 5000
+2026-07-07T15:34:23.233Z [INFO]: MongoDB connected successfully
+2026-07-07T15:34:23.249Z [INFO]: App listening on port 5000
+2026-07-07T15:34:41.680Z [INFO]: MongoDB connected successfully
+2026-07-07T15:34:41.699Z [INFO]: App listening on port 5000
+2026-07-07T15:35:47.479Z [INFO]: HTTP GET /api/products -> 200 (135ms)
+2026-07-07T15:36:25.915Z [INFO]: Product created: 6a4d1cf98b303125d769b026
+2026-07-07T15:36:25.919Z [INFO]: HTTP POST /api/products -> 201 (6444ms)
+2026-07-07T15:37:17.447Z [INFO]: Image uploaded to Cloudinary: product-crud/a5bffg6ziklxnrb1kel2
+2026-07-07T15:37:18.379Z [INFO]: Cloudinary image unlinked: product-crud/hrntryfydtstdaiodjic
+2026-07-07T15:37:18.462Z [INFO]: HTTP PUT /api/products/6a4d1cf98b303125d769b026 -> 200 (7012ms)
+2026-07-07T15:37:40.317Z [INFO]: Cloudinary image unlinked: product-crud/a5bffg6ziklxnrb1kel2
+2026-07-07T15:37:40.397Z [INFO]: HTTP DELETE /api/products/6a4d1cf98b303125d769b026 -> 200 (4496ms)
+2026-07-07T15:38:07.530Z [INFO]: MongoDB connected successfully
+2026-07-07T15:38:07.548Z [INFO]: App listening on port 5000
+2026-07-07T15:38:25.892Z [INFO]: MongoDB connected successfully
+2026-07-07T15:38:25.902Z [INFO]: App listening on port 5000
+2026-07-07T15:38:41.125Z [INFO]: MongoDB connected successfully
+2026-07-07T15:38:41.144Z [INFO]: App listening on port 5000
+2026-07-07T15:38:53.264Z [INFO]: MongoDB connected successfully
+2026-07-07T15:38:53.275Z [INFO]: App listening on port 5000
+2026-07-07T15:39:01.738Z [INFO]: MongoDB connected successfully
+2026-07-07T15:39:01.750Z [INFO]: App listening on port 5000
+2026-07-07T15:39:09.112Z [INFO]: MongoDB connected successfully
+2026-07-07T15:39:09.131Z [INFO]: App listening on port 5000

@@ -1,0 +1,39 @@
+<%- include('../partials/header') %>
+
+<div class="container mt-5">
+
+  <h2>Admin Dashboard</h2>
+
+  <p>Welcome, <%= user.name %></p>
+
+  <div class="row mt-4">
+
+    <div class="col-md-3">
+      <div class="card p-3">
+        <h5>Total Products</h5>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card p-3">
+        <h5>Active Products</h5>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card p-3">
+        <h5>Inactive Products</h5>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card p-3">
+        <h5>Total Users</h5>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+<%- include('../partials/footer') %>

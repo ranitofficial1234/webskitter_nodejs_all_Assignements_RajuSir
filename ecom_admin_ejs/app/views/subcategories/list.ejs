@@ -1,0 +1,36 @@
+<%- include('../partials/header') %>
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+  <h3>Subcategories</h3>
+  <a href="/subcategories/add" class="btn btn-primary">+ Add Subcategory</a>
+</div>
+
+<div class="card p-3">
+  <table class="table">
+    <thead>
+      <tr>
+        <th>Subcategory Name</th>
+        <th>Category Name</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <% if (subcategories.length === 0) { %>
+        <tr><td colspan="3" class="text-muted">No subcategories yet.</td></tr>
+      <% } %>
+      <% subcategories.forEach(function(sub) { %>
+        <tr>
+          <td><%= sub.name %></td>
+          <td><%= sub.categoryName %></td>
+          <td>
+            <a href="/subcategories/edit/<%= sub._id %>" class="btn btn-sm btn-outline-primary">Edit</a>
+            <a href="/subcategories/delete/<%= sub._id %>" class="btn btn-sm btn-outline-danger"
+               onclick="return confirm('Delete this subcategory?');">Delete</a>
+          </td>
+        </tr>
+      <% }); %>
+    </tbody>
+  </table>
+</div>
+
+<%- include('../partials/footer') %>

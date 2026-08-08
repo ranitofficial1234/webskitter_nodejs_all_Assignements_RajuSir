@@ -1,0 +1,72 @@
+<%- include('../partials/header') %>
+
+<h3 class="mb-4">Dashboard</h3>
+
+<div class="row mb-4">
+  <div class="col-md-4">
+    <div class="card p-3 text-center">
+      <h6 class="text-muted">Total Products</h6>
+      <h2><%= totalProducts %></h2>
+    </div>
+  </div>
+  <div class="col-md-4">
+    <div class="card p-3 text-center">
+      <h6 class="text-muted">Total Categories</h6>
+      <h2><%= totalCategories %></h2>
+    </div>
+  </div>
+  <div class="col-md-4">
+    <div class="card p-3 text-center">
+      <h6 class="text-muted">Total Subcategories</h6>
+      <h2><%= totalSubcategories %></h2>
+    </div>
+  </div>
+</div>
+
+<div class="row">
+  <div class="col-md-6">
+    <div class="card p-3">
+      <h5>Products per Category</h5>
+      <table class="table table-sm">
+        <thead>
+          <tr><th>Category</th><th>Product Count</th></tr>
+        </thead>
+        <tbody>
+          <% if (productsByCategory.length === 0) { %>
+            <tr><td colspan="2" class="text-muted">No data yet</td></tr>
+          <% } %>
+          <% productsByCategory.forEach(function(item) { %>
+            <tr>
+              <td><%= item.categoryName %></td>
+              <td><%= item.count %></td>
+            </tr>
+          <% }); %>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="col-md-6">
+    <div class="card p-3">
+      <h5>Products per Subcategory</h5>
+      <table class="table table-sm">
+        <thead>
+          <tr><th>Subcategory</th><th>Product Count</th></tr>
+        </thead>
+        <tbody>
+          <% if (productsBySubcategory.length === 0) { %>
+            <tr><td colspan="2" class="text-muted">No data yet</td></tr>
+          <% } %>
+          <% productsBySubcategory.forEach(function(item) { %>
+            <tr>
+              <td><%= item.subcategoryName %></td>
+              <td><%= item.count %></td>
+            </tr>
+          <% }); %>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<%- include('../partials/footer') %>

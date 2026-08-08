@@ -1,0 +1,296 @@
+{
+  "info": {
+    "name": "MongoDB Aggregation Pipeline - All 30 Questions",
+    "description": "Complete Postman collection for Employee Aggregation Pipeline Practice.\n\nBASE URL: http://localhost:3000/api/employees\n\nRun `npm run seed` before testing to populate 30 employee records.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:3000/api/employees",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "🔵 $MATCH Questions",
+      "item": [
+        {
+          "name": "Q1 - IT Department Employees",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/match/it-department",
+            "description": "$match: { department: 'IT' }"
+          }
+        },
+        {
+          "name": "Q2 - Salary Above 50,000",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/match/salary-above-50k",
+            "description": "$match: { salary: { $gt: 50000 } }"
+          }
+        },
+        {
+          "name": "Q3 - Active Employees Only",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/match/active",
+            "description": "$match: { status: 'Active' }"
+          }
+        },
+        {
+          "name": "Q4 - Age Between 25 and 35",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/match/age-25-to-35",
+            "description": "$match: { age: { $gte: 25, $lte: 35 } }"
+          }
+        },
+        {
+          "name": "Q5 - Kolkata + Salary Above 40,000",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/match/kolkata-above-40k",
+            "description": "$match: { city: 'Kolkata', salary: { $gt: 40000 } }"
+          }
+        }
+      ]
+    },
+    {
+      "name": "🟢 $GROUP Questions",
+      "item": [
+        {
+          "name": "Q6 - Count Employees by Department",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/group/count-by-dept",
+            "description": "$group: { _id: '$department', totalEmployees: { $sum: 1 } }"
+          }
+        },
+        {
+          "name": "Q7 - Total Salary by Department",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/group/total-salary-by-dept",
+            "description": "$group: { totalSalary: { $sum: '$salary' } }"
+          }
+        },
+        {
+          "name": "Q8 - Average Salary by Department",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/group/avg-salary-by-dept",
+            "description": "$group: { averageSalary: { $avg: '$salary' } }"
+          }
+        },
+        {
+          "name": "Q9 - Max Salary by Department",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/group/max-salary-by-dept",
+            "description": "$group: { maxSalary: { $max: '$salary' } }"
+          }
+        },
+        {
+          "name": "Q10 - Min Salary by Department",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/group/min-salary-by-dept",
+            "description": "$group: { minSalary: { $min: '$salary' } }"
+          }
+        },
+        {
+          "name": "Q11 - Employee Count by City",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/group/count-by-city",
+            "description": "$group: { _id: '$city', totalEmployees: { $sum: 1 } }"
+          }
+        },
+        {
+          "name": "Q12 - Departments with More Than 5 Employees",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/group/dept-more-than-5",
+            "description": "$group then $match: { totalEmployees: { $gt: 5 } } — like SQL HAVING"
+          }
+        }
+      ]
+    },
+    {
+      "name": "🟡 $SORT Questions",
+      "item": [
+        {
+          "name": "Q13 - Sort by Salary Ascending",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/sort/salary-asc",
+            "description": "$sort: { salary: 1 }"
+          }
+        },
+        {
+          "name": "Q14 - Sort by Salary Descending",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/sort/salary-desc",
+            "description": "$sort: { salary: -1 }"
+          }
+        },
+        {
+          "name": "Q15 - Sort by Age Descending",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/sort/age-desc",
+            "description": "$sort: { age: -1 }"
+          }
+        },
+        {
+          "name": "Q16 - Sort by Department then Salary Desc",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/sort/dept-then-salary",
+            "description": "$sort: { department: 1, salary: -1 }"
+          }
+        }
+      ]
+    },
+    {
+      "name": "🟠 $LIMIT Questions",
+      "item": [
+        {
+          "name": "Q17 - Top 5 Highest-Paid Employees",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/limit/top-5-highest-paid",
+            "description": "$sort salary desc → $limit 5"
+          }
+        },
+        {
+          "name": "Q18 - First 10 Employees",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/limit/first-10",
+            "description": "$limit: 10"
+          }
+        },
+        {
+          "name": "Q19 - Top 3 Youngest Employees",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/limit/top-3-youngest",
+            "description": "$sort age asc → $limit 3"
+          }
+        }
+      ]
+    },
+    {
+      "name": "🔴 $SKIP Questions",
+      "item": [
+        {
+          "name": "Q20 - Skip First 5 Employees",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/skip/skip-first-5",
+            "description": "$skip: 5"
+          }
+        },
+        {
+          "name": "Q21 - Page 2 (size 10)",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/skip/page-2-size-10",
+            "description": "$skip: 10, $limit: 10 — page=(2-1)*10"
+          }
+        },
+        {
+          "name": "Q22 - Page 3 (size 20)",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/skip/page-3-size-20",
+            "description": "$skip: 40, $limit: 20 — page=(3-1)*20"
+          }
+        }
+      ]
+    },
+    {
+      "name": "🟣 $ADDFIELDS Questions",
+      "item": [
+        {
+          "name": "Q23 - Add Bonus Field (10% of salary)",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/addfields/bonus",
+            "description": "$addFields: { bonus: { $multiply: ['$salary', 0.10] } }"
+          }
+        },
+        {
+          "name": "Q24 - Add Annual Salary Field (salary × 12)",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/addfields/annual-salary",
+            "description": "$addFields: { annualSalary: { $multiply: ['$salary', 12] } }"
+          }
+        },
+        {
+          "name": "Q25 - Add Salary Category (High/Medium/Low)",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/addfields/salary-category",
+            "description": "$addFields with nested $cond — >70k=High, 40k-70k=Medium, <40k=Low"
+          }
+        },
+        {
+          "name": "Q26 - Add Employee Label (concat)",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/addfields/employee-label",
+            "description": "$addFields: { employeeLabel: { $concat: ['$name', ' - ', '$department', ' Department'] } }"
+          }
+        }
+      ]
+    },
+    {
+      "name": "⚪ $SAMPLE Questions",
+      "item": [
+        {
+          "name": "Q27 - 5 Random Employees",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/sample/random-5",
+            "description": "$sample: { size: 5 } — results change on every request!"
+          }
+        },
+        {
+          "name": "Q28 - 3 Random IT Employees",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/sample/random-3-it",
+            "description": "$match IT → $sample: { size: 3 }"
+          }
+        }
+      ]
+    },
+    {
+      "name": "🏆 Mixed Aggregation Questions",
+      "item": [
+        {
+          "name": "Q29 - Top 5 Departments by Avg Salary (Active only)",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/mixed/top-5-dept-avg-salary",
+            "description": "$match Active → $group avgSalary → $sort desc → $limit 5 → $project clean output"
+          }
+        },
+        {
+          "name": "Q30 - Full Department Report",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/mixed/department-report",
+            "description": "$group all 5 stats → $sort avgSalary desc → $project clean output"
+          }
+        }
+      ]
+    }
+  ]
+}

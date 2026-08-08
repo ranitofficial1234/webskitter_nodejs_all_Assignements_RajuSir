@@ -1,0 +1,44 @@
+<%- include('../partials/header') %>
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+  <h3>Categories</h3>
+  <a href="/categories/add" class="btn btn-primary">+ Add Category</a>
+</div>
+
+<div class="card p-3">
+  <table class="table">
+    <thead>
+      <tr>
+        <th>Category Name</th>
+        <th>Subcategories</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <% if (categories.length === 0) { %>
+        <tr><td colspan="3" class="text-muted">No categories yet.</td></tr>
+      <% } %>
+      <% categories.forEach(function(cat) { %>
+        <tr>
+          <td><%= cat.name %></td>
+          <td>
+            <% if (cat.subcategories.length === 0) { %>
+              <span class="text-muted">None</span>
+            <% } else { %>
+              <% cat.subcategories.forEach(function(sub) { %>
+                <span class="badge bg-light text-dark border me-1"><%= sub.name %></span>
+              <% }); %>
+            <% } %>
+          </td>
+          <td>
+            <a href="/categories/edit/<%= cat._id %>" class="btn btn-sm btn-outline-primary">Edit</a>
+            <a href="/categories/delete/<%= cat._id %>" class="btn btn-sm btn-outline-danger"
+               onclick="return confirm('Deleting this category will also delete its subcategories. Continue?');">Delete</a>
+          </td>
+        </tr>
+      <% }); %>
+    </tbody>
+  </table>
+</div>
+
+<%- include('../partials/footer') %>
